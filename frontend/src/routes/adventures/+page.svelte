@@ -240,15 +240,6 @@
 							checked
 						/>
 					</label>
-					<label class="label cursor-pointer">
-						<span class="label-text">Featured</span>
-						<input
-							type="checkbox"
-							id="featured"
-							name="featured"
-							class="checkbox checkbox-primary"
-						/>
-					</label>
 					<!-- <div class="divider"></div> -->
 					<h3 class="text-center font-semibold text-lg mb-4">Sort</h3>
 					<p class="text-md font-semibold mb-2">Order Direction</p>
@@ -290,6 +281,16 @@
 						id="rating"
 						class="radio radio-primary"
 					/>
+					<br />
+					<label class="label cursor-pointer">
+						<span class="label-text">Include Collection Adventures</span>
+						<input
+							type="checkbox"
+							name="include_collections"
+							id="include_collections"
+							class="checkbox checkbox-primary"
+						/>
+					</label>
 					<button type="submit" class="btn btn-primary mt-4">Filter</button>
 				</form>
 				<div class="divider"></div>
